@@ -1,162 +1,87 @@
-<div align="center">
+<p align="center">
+  <img src="./banner.jpg" alt="Banner" width="100%">
+</p>
 
-<img src="banner.jpg" width="100%" alt="banner"/>
+<h1 align="center">Hi 👋🏻, I'm Abhishek</h1>
 
-<br/>
+<h3 align="center">Software Engineer · Backend, Cloud & AI/ML</h3>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=1000&color=FFFFFF&center=true&vCenter=true&width=700&lines=Software+%7C+Cloud+%7C+AI%2FML;Shipping+open-source+into+the+real+world;Backend+systems+%26+developer+tools)](https://github.com/Abhishek764)
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=C9D1D9&center=true&vCenter=true&width=700&height=60&lines=%3E+Shipping+Open+Source;%3E+Backend+Systems+%26+Dev+Tools;%3E+Breaking+Things+in+Prod;%3E+Still+On+Watch+at+2am" alt="Typing SVG" />
+</p>
 
-<img src="https://komarev.com/ghpvc/?username=Abhishek764&style=flat-square&color=555555&label=PROFILE+VIEWS" alt="profile views"/>
-&nbsp;
-<a href="https://www.linkedin.com/in/abhishek-kumar-831056237/"><img src="https://img.shields.io/badge/-Say%20Hi-0D1117?style=flat-square&logo=handshake&logoColor=white" alt="say hi"/></a>
+<h2 align="center">🚀 About Me</h2>
 
-<br/>
+<img align="right" src="./flor-ascii.jpg" width="240" alt="ASCII flower"/>
 
-<img src="globe.gif" width="230" alt="rotating particle globe"/>
+So here's the deal ☕ I'm a software engineer from Noida working across backend systems, cloud/DevOps, and AI/ML. Not because I have to, but because the overlap is where the interesting problems live.
 
-</div>
+I build things and ship them open-source, because I'd rather make something people can actually run than let it rot in a private repo. Right now that means [litti](https://github.com/Abhishek764/litti), a lie detector for the Approve button, plus fixes in production codebases like [SigNoz](https://github.com/SigNoz/signoz).
 
----
+My days basically go: design a system → build it → break it in a way I didn't think was possible → fix the bug I definitely just created → question every decision I made → repeat.
 
-## ✦ About
-
-<img align="right" src="flor-ascii.jpg" width="220" alt="ascii art"/>
-
-**Hey, I'm Abhishek Kumar** — software engineer from Noida, working across backend systems, cloud/DevOps, and AI/ML.
-
-I like problems that live where those fields overlap: observability pipelines, developer tooling, and the unglamorous reliability work that keeps systems honest. Most of what I build ends up open-source — I'd rather ship something people can actually run than let it rot in a private repo.
-
-Lately: contributing to production codebases (SigNoz, open-design), building AI-assisted developer tools, and sharpening Go + TypeScript.
-
-- 🔭 Building developer tools and AI-powered apps
-- 🌱 Deep in distributed systems, observability, and Go
-- 🤝 Open to open-source collaboration
-- 📫 **work.abhishek91@gmail.com** · [Portfolio](https://abhiyad.vercel.app/)
+Powered by caffeine, Go, TypeScript, and an unreasonable amount of 2am debugging (in that exact order).
 
 <br clear="right"/>
 
----
+<h2 align="center">🤝 Connect</h2>
 
-## ✦ Featured Project — litti
+<p align="center">
+<a href="https://www.linkedin.com/in/abhishek-kumar-831056237/"><img src="https://img.shields.io/badge/linkedin-logo?style=for-the-badge&logo=linkedin&logoColor=white&color=%230a77b6" alt="linkedin"></a>
+<a href="https://www.instagram.com/abhi_fv/"><img src="https://img.shields.io/badge/instagram-logo?style=for-the-badge&logo=instagram&logoColor=white&color=%23F35369" alt="instagram"></a>
+<a href="https://x.com/Abhishe79827496"><img src="https://img.shields.io/badge/twitter-logo?style=for-the-badge&logo=x&logoColor=white&color=black" alt="x"></a>
+<a href="https://abhiyad.vercel.app/"><img src="https://img.shields.io/badge/portfolio-logo?style=for-the-badge&logo=vercel&logoColor=white&color=black" alt="portfolio"></a>
+<a href="mailto:work.abhishek91@gmail.com"><img src="https://img.shields.io/badge/gmail-logo?style=for-the-badge&logo=gmail&logoColor=white&color=black" alt="email"></a>
+</p>
 
-<div align="center">
+<h2 align="center">💻 Tech Stack</h2>
 
-<a href="https://github.com/Abhishek764/litti">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Abhishek764&repo=litti&theme=github_dark&bg_color=0D1117&border_color=30363D&title_color=FFFFFF&text_color=8B949E&icon_color=FFFFFF" alt="litti"/>
-</a>
+<p align="center">
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg">
+<img width="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg">
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg">
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original-wordmark.svg">
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg">
+<img width="30" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg">
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg">
+<br><br>
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg">
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg">
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg">
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg">
+<img width="30" src="https://skillicons.dev/icons?i=tailwind">
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg">
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-original.svg">
+<br><br>
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg">
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg">
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg">
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prometheus/prometheus-original.svg">
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grafana/grafana-original.svg">
+<img width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg">
+</p>
 
-</div>
+<h2 align="center">📊 Contributions</h2>
 
-**A lie detector for the Approve button.** `litti` proves a human actually read what they approved before an AI agent acts on it — risk tiering, comprehension checks, and hash-chained receipts that make "I reviewed it" verifiable instead of a vibe.
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-view.svg" alt="3D contribution graph with language breakdown" width="100%"/>
+</p>
 
-> Built because agents now ship code, move money, and touch prod on a human's single click — and that click was becoming a rubber stamp.
+<h2 align="center">⌘ Commit Activity</h2>
 
-<div align="center">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Abhishek764/Abhishek764/output/github-contribution-grid-snake-dark.svg" alt="contribution snake">
+</p>
 
-[![Open litti](https://img.shields.io/badge/▶_Open_litti-0D1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abhishek764/litti)
-&nbsp;
-[![Star](https://img.shields.io/github/stars/Abhishek764/litti?style=for-the-badge&logo=github&logoColor=white&color=0D1117&labelColor=0D1117)](https://github.com/Abhishek764/litti/stargazers)
+<h2 align="center">⌘ Quote</h2>
 
-</div>
+<p align="center">
+  <em>"I'd rather ship something people can actually run."</em>
+  <br>
+  <sub>— Abhishek</sub>
+</p>
 
----
-
-## ✦ More Projects
-
-<details open>
-<summary><b>Click to browse the rest &nbsp;▾</b></summary>
-
-<br/>
-
-<div align="center">
-
-<a href="https://github.com/Abhishek764/JobPilot">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Abhishek764&repo=JobPilot&theme=github_dark&bg_color=0D1117&border_color=30363D&title_color=FFFFFF&text_color=8B949E&icon_color=FFFFFF" alt="JobPilot"/>
-</a>
-<a href="https://github.com/Abhishek764/memory-lantern">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Abhishek764&repo=memory-lantern&theme=github_dark&bg_color=0D1117&border_color=30363D&title_color=FFFFFF&text_color=8B949E&icon_color=FFFFFF" alt="memory-lantern"/>
-</a>
-
-<a href="https://github.com/Abhishek764/devsweep">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Abhishek764&repo=devsweep&theme=github_dark&bg_color=0D1117&border_color=30363D&title_color=FFFFFF&text_color=8B949E&icon_color=FFFFFF" alt="devsweep"/>
-</a>
-<a href="https://github.com/Abhishek764/oss-contribution-guide">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Abhishek764&repo=oss-contribution-guide&theme=github_dark&bg_color=0D1117&border_color=30363D&title_color=FFFFFF&text_color=8B949E&icon_color=FFFFFF" alt="oss-contribution-guide"/>
-</a>
-
-</div>
-
-| Project | What it does |
-|---------|--------------|
-| [**JobPilot**](https://github.com/Abhishek764/JobPilot) | AI-powered job discovery + application tracker that automates the job-search grind for engineers. |
-| [**memory-lantern**](https://github.com/Abhishek764/memory-lantern) | Private, local-first remembrance book powered by Gemma via Ollama. |
-| [**devsweep**](https://github.com/Abhishek764/devsweep) | CLI that finds and clears dev artifacts, caches, and temp files piling up across projects. |
-| [**oss-contribution-guide**](https://github.com/Abhishek764/oss-contribution-guide) | Beginner-friendly, step-by-step guide to open-source: Git, finding issues, rebasing, first PR. |
-
-</details>
-
----
-
-## ✦ Open Source
-
-<details>
-<summary><b>I contribute to real production codebases, not just side projects &nbsp;▾</b></summary>
-
-<br/>
-
-- **[SigNoz](https://github.com/SigNoz/signoz)** — open-source observability platform. Alerting correctness fixes in the rules engine and ClickHouse dev-env hardening.
-- **[open-design](https://github.com/nexu-io/open-design)** — API error-contract design discussions (mapping dependency-unavailable failures to `503 + Retry-After` instead of generic `500`).
-
-</details>
-
----
 
 <div align="center">
-
-## ✦ Tech
-
-![Go](https://img.shields.io/badge/Go-0D1117?style=for-the-badge&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=node.js&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-0D1117?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-0D1117?style=for-the-badge&logo=kubernetes&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=white)
-![ClickHouse](https://img.shields.io/badge/ClickHouse-0D1117?style=for-the-badge&logo=clickhouse&logoColor=white)
-
----
-
-## ✦ Stats
-
-<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=abhishek764&theme=github_dark" alt="stats"/>
-<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=abhishek764&theme=github_dark" alt="most used languages"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=abhishek764&hide_border=false&background=0D1117&border=30363D&stroke=FFFFFF&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&currStreakLabel=FFFFFF&sideNums=FFFFFF&sideLabels=8B949E&dates=8B949E" alt="streak" width="500"/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=Abhishek764&theme=matrix&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" alt="trophies"/>
-
----
-
-## ✦ Contribution
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abhishek764/Abhishek764/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abhishek764/Abhishek764/output/github-contribution-grid-snake.svg" />
-  <img alt="Abhishek's contribution snake animation" src="https://raw.githubusercontent.com/Abhishek764/Abhishek764/output/github-contribution-grid-snake.svg" />
-</picture>
-
----
-
-## ✦ Connect
-
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhishek-kumar-831056237/)
-[![Twitter](https://img.shields.io/badge/TWITTER-0D1117?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Abhishe79827496)
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-0D1117?style=for-the-badge&logo=vercel&logoColor=white)](https://abhiyad.vercel.app/)
-[![Gmail](https://img.shields.io/badge/GMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=white)](mailto:work.abhishek91@gmail.com)
-
-<br/>
-
-<i>“I'd rather ship something people can actually run.”</i>
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=3B82F6&height=100&section=footer" width="100%"/>
 </div>
