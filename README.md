@@ -13,7 +13,7 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Abhishek764&label=Profile%20views&color=39d353&style=flat" alt="profile views">
   <a href="https://github.com/Abhishek764?tab=followers"><img src="https://img.shields.io/github/followers/Abhishek764?label=Followers&style=flat&color=26a641&logo=github" alt="followers"></a>
-  <a href="https://github.com/Abhishek764/litti"><img src="https://img.shields.io/github/stars/Abhishek764/litti?label=litti%20stars&style=flat&color=006d32&logo=github" alt="litti stars"></a>
+  <a href="https://github.com/Abhishek764/opensky"><img src="https://img.shields.io/github/stars/Abhishek764/litti?label=opensky%20stars&style=flat&color=006d32&logo=github" alt="litti stars"></a>
 </p>
 
 <h2 align="center">🚀 About Me</h2>
